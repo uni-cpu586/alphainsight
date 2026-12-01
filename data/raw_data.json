@@ -1,254 +1,254 @@
 {
-  "date": "2026-11-29",
-  "stock_market_date": "2026-11-27",
+  "date": "2026-12-01",
+  "stock_market_date": "2026-12-01",
   "stock_market": {
     "net_buy_sell_rank": {
       "foreign_buy": [
         {
           "rank": 1,
-          "stock_name": "國泰金",
-          "ticker": "2882",
-          "net_buy_shares": 19902063
+          "stock_name": "台玻",
+          "ticker": "1802",
+          "net_buy_shares": 44414575
         },
         {
           "rank": 2,
-          "stock_name": "中信金",
-          "ticker": "2891",
-          "net_buy_shares": 17633825
+          "stock_name": "元大台灣50",
+          "ticker": "0050",
+          "net_buy_shares": 22492653
         },
         {
           "rank": 3,
-          "stock_name": "台新新光金",
-          "ticker": "2887",
-          "net_buy_shares": 16801948
+          "stock_name": "長榮",
+          "ticker": "2603",
+          "net_buy_shares": 17310993
         },
         {
           "rank": 4,
-          "stock_name": "上海商銀",
-          "ticker": "5876",
-          "net_buy_shares": 15577310
+          "stock_name": "南亞科",
+          "ticker": "2408",
+          "net_buy_shares": 13390851
         },
         {
           "rank": 5,
-          "stock_name": "長榮",
-          "ticker": "2603",
-          "net_buy_shares": 12914061
+          "stock_name": "華邦電",
+          "ticker": "2344",
+          "net_buy_shares": 12872054
         },
         {
           "rank": 6,
-          "stock_name": "元大台灣50",
-          "ticker": "0050",
-          "net_buy_shares": 11484011
+          "stock_name": "國泰金",
+          "ticker": "2882",
+          "net_buy_shares": 11870864
         },
         {
           "rank": 7,
-          "stock_name": "富邦科技",
-          "ticker": "0052",
-          "net_buy_shares": 9854182
+          "stock_name": "萬海",
+          "ticker": "2615",
+          "net_buy_shares": 8897617
         },
         {
           "rank": 8,
-          "stock_name": "玉山金",
-          "ticker": "2884",
-          "net_buy_shares": 8721648
+          "stock_name": "事欣科",
+          "ticker": "4916",
+          "net_buy_shares": 7984791
         },
         {
           "rank": 9,
-          "stock_name": "鴻海",
-          "ticker": "2317",
-          "net_buy_shares": 8215980
+          "stock_name": "富邦金",
+          "ticker": "2881",
+          "net_buy_shares": 6772960
         },
         {
           "rank": 10,
-          "stock_name": "中租-KY",
-          "ticker": "5871",
-          "net_buy_shares": 7238851
+          "stock_name": "緯創",
+          "ticker": "3231",
+          "net_buy_shares": 6538212
         }
       ],
       "foreign_sell": [
         {
           "rank": 1,
-          "stock_name": "永豐金",
-          "ticker": "2890",
-          "net_sell_shares": -43961258
+          "stock_name": "第一金",
+          "ticker": "2892",
+          "net_sell_shares": -44859206
         },
         {
           "rank": 2,
-          "stock_name": "第一金",
-          "ticker": "2892",
-          "net_sell_shares": -37920798
+          "stock_name": "永豐金",
+          "ticker": "2890",
+          "net_sell_shares": -41533128
         },
         {
           "rank": 3,
           "stock_name": "兆豐金",
           "ticker": "2886",
-          "net_sell_shares": -27460405
+          "net_sell_shares": -41057286
         },
         {
           "rank": 4,
-          "stock_name": "中華電",
-          "ticker": "2412",
-          "net_sell_shares": -24272816
+          "stock_name": "聯電",
+          "ticker": "2303",
+          "net_sell_shares": -24608349
         },
         {
           "rank": 5,
-          "stock_name": "聯電",
-          "ticker": "2303",
-          "net_sell_shares": -17426485
+          "stock_name": "中鋼",
+          "ticker": "2002",
+          "net_sell_shares": -19388950
         },
         {
           "rank": 6,
-          "stock_name": "友達",
-          "ticker": "2409",
-          "net_sell_shares": -13863547
+          "stock_name": "長榮航",
+          "ticker": "2618",
+          "net_sell_shares": -14845480
         },
         {
           "rank": 7,
-          "stock_name": "長榮航",
-          "ticker": "2618",
-          "net_sell_shares": -12052197
+          "stock_name": "群創",
+          "ticker": "3481",
+          "net_sell_shares": -13097845
         },
         {
           "rank": 8,
-          "stock_name": "敬鵬",
-          "ticker": "2355",
-          "net_sell_shares": -10302264
+          "stock_name": "仁寶",
+          "ticker": "2324",
+          "net_sell_shares": -10290180
         },
         {
           "rank": 9,
-          "stock_name": "台積電",
-          "ticker": "2330",
-          "net_sell_shares": -8710559
+          "stock_name": "華航",
+          "ticker": "2610",
+          "net_sell_shares": -10164780
         },
         {
           "rank": 10,
-          "stock_name": "凱基金",
-          "ticker": "2883",
-          "net_sell_shares": -8275026
+          "stock_name": "玉山金",
+          "ticker": "2884",
+          "net_sell_shares": -8264715
         }
       ],
       "trust_buy": [
         {
           "rank": 1,
-          "stock_name": "永豐金",
-          "ticker": "2890",
-          "net_buy_shares": 35386000
+          "stock_name": "第一金",
+          "ticker": "2892",
+          "net_buy_shares": 53800694
         },
         {
           "rank": 2,
-          "stock_name": "第一金",
-          "ticker": "2892",
-          "net_buy_shares": 32550000
+          "stock_name": "永豐金",
+          "ticker": "2890",
+          "net_buy_shares": 53747877
         },
         {
           "rank": 3,
-          "stock_name": "中華電",
-          "ticker": "2412",
-          "net_buy_shares": 22766000
+          "stock_name": "兆豐金",
+          "ticker": "2886",
+          "net_buy_shares": 43312231
         },
         {
           "rank": 4,
-          "stock_name": "兆豐金",
-          "ticker": "2886",
-          "net_buy_shares": 21203000
+          "stock_name": "聯電",
+          "ticker": "2303",
+          "net_buy_shares": 22253665
         },
         {
           "rank": 5,
-          "stock_name": "聯電",
-          "ticker": "2303",
-          "net_buy_shares": 18670895
+          "stock_name": "日月光投控",
+          "ticker": "3711",
+          "net_buy_shares": 8727892
         },
         {
           "rank": 6,
-          "stock_name": "長榮航",
-          "ticker": "2618",
-          "net_buy_shares": 10074000
+          "stock_name": "統一",
+          "ticker": "1216",
+          "net_buy_shares": 7785000
         },
         {
           "rank": 7,
-          "stock_name": "凱基金",
-          "ticker": "2883",
-          "net_buy_shares": 9339000
+          "stock_name": "元大台灣50",
+          "ticker": "0050",
+          "net_buy_shares": 6859000
         },
         {
           "rank": 8,
-          "stock_name": "統一",
-          "ticker": "1216",
-          "net_buy_shares": 7541000
+          "stock_name": "群創",
+          "ticker": "3481",
+          "net_buy_shares": 4893924
         },
         {
           "rank": 9,
-          "stock_name": "正新",
-          "ticker": "2105",
-          "net_buy_shares": 7334000
+          "stock_name": "景碩",
+          "ticker": "3189",
+          "net_buy_shares": 4184100
         },
         {
           "rank": 10,
-          "stock_name": "亞泥",
-          "ticker": "1102",
-          "net_buy_shares": 5684000
+          "stock_name": "光寶科",
+          "ticker": "2301",
+          "net_buy_shares": 4152062
         }
       ],
       "trust_sell": [
         {
           "rank": 1,
-          "stock_name": "國泰金",
-          "ticker": "2882",
-          "net_sell_shares": -20933000
+          "stock_name": "長榮",
+          "ticker": "2603",
+          "net_sell_shares": -18421000
         },
         {
           "rank": 2,
           "stock_name": "台新新光金",
           "ticker": "2887",
-          "net_sell_shares": -18579000
+          "net_sell_shares": -16241000
         },
         {
           "rank": 3,
-          "stock_name": "長榮",
-          "ticker": "2603",
-          "net_sell_shares": -15513000
+          "stock_name": "國泰金",
+          "ticker": "2882",
+          "net_sell_shares": -15900245
         },
         {
           "rank": 4,
-          "stock_name": "上海商銀",
-          "ticker": "5876",
-          "net_sell_shares": -15065000
+          "stock_name": "中信金",
+          "ticker": "2891",
+          "net_sell_shares": -15491374
         },
         {
           "rank": 5,
-          "stock_name": "中信金",
-          "ticker": "2891",
-          "net_sell_shares": -14892000
+          "stock_name": "華南金",
+          "ticker": "2880",
+          "net_sell_shares": -13074000
         },
         {
           "rank": 6,
-          "stock_name": "華南金",
-          "ticker": "2880",
-          "net_sell_shares": -11257000
+          "stock_name": "中租-KY",
+          "ticker": "5871",
+          "net_sell_shares": -12170828
         },
         {
           "rank": 7,
-          "stock_name": "中租-KY",
-          "ticker": "5871",
-          "net_sell_shares": -10731000
+          "stock_name": "英業達",
+          "ticker": "2356",
+          "net_sell_shares": -7102155
         },
         {
           "rank": 8,
-          "stock_name": "玉山金",
-          "ticker": "2884",
-          "net_sell_shares": -10425000
+          "stock_name": "富邦金",
+          "ticker": "2881",
+          "net_sell_shares": -6035090
         },
         {
           "rank": 9,
-          "stock_name": "台灣高鐵",
-          "ticker": "2633",
-          "net_sell_shares": -10130000
+          "stock_name": "上海商銀",
+          "ticker": "5876",
+          "net_sell_shares": -5680000
         },
         {
           "rank": 10,
-          "stock_name": "寶成",
-          "ticker": "9904",
-          "net_sell_shares": -5455000
+          "stock_name": "凱基金",
+          "ticker": "2883",
+          "net_sell_shares": -2816285
         }
       ],
       "dealer_buy": [
@@ -256,123 +256,123 @@
           "rank": 1,
           "stock_name": "元大台灣50",
           "ticker": "0050",
-          "net_buy_shares": 7319013
+          "net_buy_shares": 2263962
         },
         {
           "rank": 2,
-          "stock_name": "富邦科技",
-          "ticker": "0052",
-          "net_buy_shares": 1957813
-        },
-        {
-          "rank": 3,
-          "stock_name": "中華電",
-          "ticker": "2412",
-          "net_buy_shares": 818000
-        },
-        {
-          "rank": 4,
-          "stock_name": "凱基金",
-          "ticker": "2883",
-          "net_buy_shares": 817693
-        },
-        {
-          "rank": 5,
-          "stock_name": "中鋼",
-          "ticker": "2002",
-          "net_buy_shares": 575000
-        },
-        {
-          "rank": 6,
-          "stock_name": "台積電",
-          "ticker": "2330",
-          "net_buy_shares": 557020
-        },
-        {
-          "rank": 7,
-          "stock_name": "台新新光金",
-          "ticker": "2887",
-          "net_buy_shares": 550819
-        },
-        {
-          "rank": 8,
-          "stock_name": "永豐金",
-          "ticker": "2890",
-          "net_buy_shares": 463990
-        },
-        {
-          "rank": 9,
-          "stock_name": "兆豐金",
-          "ticker": "2886",
-          "net_buy_shares": 459642
-        },
-        {
-          "rank": 10,
-          "stock_name": "華南金",
-          "ticker": "2880",
-          "net_buy_shares": 414857
-        }
-      ],
-      "dealer_sell": [
-        {
-          "rank": 1,
-          "stock_name": "聯電",
-          "ticker": "2303",
-          "net_sell_shares": -868110
-        },
-        {
-          "rank": 2,
-          "stock_name": "仁寶",
-          "ticker": "2324",
-          "net_sell_shares": -828636
+          "stock_name": "敬鵬",
+          "ticker": "2355",
+          "net_buy_shares": 2104804
         },
         {
           "rank": 3,
           "stock_name": "友達",
           "ticker": "2409",
-          "net_sell_shares": -748000
+          "net_buy_shares": 785000
         },
         {
           "rank": 4,
-          "stock_name": "遠傳",
-          "ticker": "4904",
-          "net_sell_shares": -717000
+          "stock_name": "國喬",
+          "ticker": "1312",
+          "net_buy_shares": 504000
         },
         {
           "rank": 5,
-          "stock_name": "華通",
-          "ticker": "2313",
-          "net_sell_shares": -714257
+          "stock_name": "聯電",
+          "ticker": "2303",
+          "net_buy_shares": 423999
         },
         {
           "rank": 6,
-          "stock_name": "宏碁",
-          "ticker": "2353",
-          "net_sell_shares": -530402
+          "stock_name": "晶豪科",
+          "ticker": "3006",
+          "net_buy_shares": 407000
         },
         {
           "rank": 7,
-          "stock_name": "群創",
-          "ticker": "3481",
-          "net_sell_shares": -464000
+          "stock_name": "中華電",
+          "ticker": "2412",
+          "net_buy_shares": 384000
         },
         {
           "rank": 8,
-          "stock_name": "華邦電",
-          "ticker": "2344",
-          "net_sell_shares": -368564
+          "stock_name": "元大高股息",
+          "ticker": "0056",
+          "net_buy_shares": 359000
         },
         {
           "rank": 9,
-          "stock_name": "神達",
-          "ticker": "3706",
-          "net_sell_shares": -355000
+          "stock_name": "萬海",
+          "ticker": "2615",
+          "net_buy_shares": 335000
         },
         {
           "rank": 10,
-          "stock_name": "聯強",
-          "ticker": "2347",
-          "net_sell_shares": -331602
+          "stock_name": "富邦科技",
+          "ticker": "0052",
+          "net_buy_shares": 325000
+        }
+      ],
+      "dealer_sell": [
+        {
+          "rank": 1,
+          "stock_name": "日月光投控",
+          "ticker": "3711",
+          "net_sell_shares": -1471964
+        },
+        {
+          "rank": 2,
+          "stock_name": "遠傳",
+          "ticker": "4904",
+          "net_sell_shares": -1306000
+        },
+        {
+          "rank": 3,
+          "stock_name": "華邦電",
+          "ticker": "2344",
+          "net_sell_shares": -946280
+        },
+        {
+          "rank": 4,
+          "stock_name": "南亞科",
+          "ticker": "2408",
+          "net_sell_shares": -716757
+        },
+        {
+          "rank": 5,
+          "stock_name": "鴻海",
+          "ticker": "2317",
+          "net_sell_shares": -711000
+        },
+        {
+          "rank": 6,
+          "stock_name": "兆豐金",
+          "ticker": "2886",
+          "net_sell_shares": -585056
+        },
+        {
+          "rank": 7,
+          "stock_name": "台玻",
+          "ticker": "1802",
+          "net_sell_shares": -554473
+        },
+        {
+          "rank": 8,
+          "stock_name": "南亞",
+          "ticker": "1303",
+          "net_sell_shares": -527267
+        },
+        {
+          "rank": 9,
+          "stock_name": "景碩",
+          "ticker": "3189",
+          "net_sell_shares": -397000
+        },
+        {
+          "rank": 10,
+          "stock_name": "旺宏",
+          "ticker": "2337",
+          "net_sell_shares": -299709
         }
       ]
     },
@@ -380,26 +380,26 @@
       {
         "branch_name": "美商高盛",
         "action": "buy",
-        "target": "國泰金",
-        "shares": 6965722
+        "target": "台玻",
+        "shares": 15545101
       },
       {
         "branch_name": "凱基台北",
         "action": "buy",
         "target": "元大台灣50",
-        "shares": 2927605
+        "shares": 905584
       },
       {
         "branch_name": "元大投信",
         "action": "buy",
-        "target": "永豐金",
-        "shares": 15923700
+        "target": "第一金",
+        "shares": 24210312
       },
       {
         "branch_name": "摩根大通",
         "action": "sell",
-        "target": "永豐金",
-        "shares": 13188377
+        "target": "第一金",
+        "shares": 13457761
       }
     ]
   },
