@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-10",
-  "stock_market_date": "2026-12-10",
+  "date": "2026-12-11",
+  "stock_market_date": "2026-12-11",
   "stock_market": {
     "net_buy_sell_rank": {
       "foreign_buy": [
         {
           "rank": 1,
-          "stock_name": "群創",
-          "ticker": "3481",
-          "net_buy_shares": 13812751
+          "stock_name": "長榮航",
+          "ticker": "2618",
+          "net_buy_shares": 19781446
         },
         {
           "rank": 2,
-          "stock_name": "聯電",
-          "ticker": "2303",
-          "net_buy_shares": 12512327
+          "stock_name": "台塑化",
+          "ticker": "6505",
+          "net_buy_shares": 9012430
         },
         {
           "rank": 3,
-          "stock_name": "華航",
-          "ticker": "2610",
-          "net_buy_shares": 10385132
+          "stock_name": "台塑",
+          "ticker": "1301",
+          "net_buy_shares": 8186122
         },
         {
           "rank": 4,
-          "stock_name": "台塑",
-          "ticker": "1301",
-          "net_buy_shares": 9483452
+          "stock_name": "敬鵬",
+          "ticker": "2355",
+          "net_buy_shares": 5284081
         },
         {
           "rank": 5,
-          "stock_name": "長榮航",
-          "ticker": "2618",
-          "net_buy_shares": 8559724
+          "stock_name": "華航",
+          "ticker": "2610",
+          "net_buy_shares": 4408471
         },
         {
           "rank": 6,
-          "stock_name": "台玻",
-          "ticker": "1802",
-          "net_buy_shares": 7358940
+          "stock_name": "華邦電",
+          "ticker": "2344",
+          "net_buy_shares": 3735377
         },
         {
           "rank": 7,
-          "stock_name": "中鋼",
-          "ticker": "2002",
-          "net_buy_shares": 4711324
+          "stock_name": "富邦科技",
+          "ticker": "0052",
+          "net_buy_shares": 2746357
         },
         {
           "rank": 8,
-          "stock_name": "台新新光金",
-          "ticker": "2887",
-          "net_buy_shares": 4157318
+          "stock_name": "廣豐",
+          "ticker": "1416",
+          "net_buy_shares": 2264331
         },
         {
           "rank": 9,
-          "stock_name": "佳世達",
-          "ticker": "2352",
-          "net_buy_shares": 3916396
+          "stock_name": "金寶",
+          "ticker": "2312",
+          "net_buy_shares": 2160608
         },
         {
           "rank": 10,
-          "stock_name": "臺企銀",
-          "ticker": "2834",
-          "net_buy_shares": 3683905
+          "stock_name": "大成",
+          "ticker": "1210",
+          "net_buy_shares": 2105592
         }
       ],
       "foreign_sell": [
@@ -70,309 +70,309 @@
           "rank": 1,
           "stock_name": "元大台灣50",
           "ticker": "0050",
-          "net_sell_shares": -18499949
+          "net_sell_shares": -149786375
         },
         {
           "rank": 2,
-          "stock_name": "中信金",
-          "ticker": "2891",
-          "net_sell_shares": -11796249
+          "stock_name": "台新新光金",
+          "ticker": "2887",
+          "net_sell_shares": -26543966
         },
         {
           "rank": 3,
-          "stock_name": "敬鵬",
-          "ticker": "2355",
-          "net_sell_shares": -9778602
-        },
-        {
-          "rank": 4,
-          "stock_name": "鴻海",
-          "ticker": "2317",
-          "net_sell_shares": -5074366
-        },
-        {
-          "rank": 5,
-          "stock_name": "台積電",
-          "ticker": "2330",
-          "net_sell_shares": -4966684
-        },
-        {
-          "rank": 6,
-          "stock_name": "華邦電",
-          "ticker": "2344",
-          "net_sell_shares": -4634065
-        },
-        {
-          "rank": 7,
-          "stock_name": "凱基金",
-          "ticker": "2883",
-          "net_sell_shares": -4313687
-        },
-        {
-          "rank": 8,
-          "stock_name": "富邦科技",
-          "ticker": "0052",
-          "net_sell_shares": -4155867
-        },
-        {
-          "rank": 9,
-          "stock_name": "元大高股息",
-          "ticker": "0056",
-          "net_sell_shares": -3340910
-        },
-        {
-          "rank": 10,
-          "stock_name": "智邦",
-          "ticker": "2345",
-          "net_sell_shares": -3130764
-        }
-      ],
-      "trust_buy": [
-        {
-          "rank": 1,
-          "stock_name": "華航",
-          "ticker": "2610",
-          "net_buy_shares": 9156000
-        },
-        {
-          "rank": 2,
-          "stock_name": "第一金",
-          "ticker": "2892",
-          "net_buy_shares": 8195000
-        },
-        {
-          "rank": 3,
-          "stock_name": "大聯大",
-          "ticker": "3702",
-          "net_buy_shares": 5085500
-        },
-        {
-          "rank": 4,
-          "stock_name": "台玻",
-          "ticker": "1802",
-          "net_buy_shares": 4142000
-        },
-        {
-          "rank": 5,
-          "stock_name": "智邦",
-          "ticker": "2345",
-          "net_buy_shares": 2792730
-        },
-        {
-          "rank": 6,
-          "stock_name": "矽格",
-          "ticker": "6257",
-          "net_buy_shares": 2387000
-        },
-        {
-          "rank": 7,
-          "stock_name": "凱基金",
-          "ticker": "2883",
-          "net_buy_shares": 2268000
-        },
-        {
-          "rank": 8,
-          "stock_name": "長榮",
-          "ticker": "2603",
-          "net_buy_shares": 1762300
-        },
-        {
-          "rank": 9,
-          "stock_name": "台灣高鐵",
-          "ticker": "2633",
-          "net_buy_shares": 1624000
-        },
-        {
-          "rank": 10,
-          "stock_name": "文曄",
-          "ticker": "3036",
-          "net_buy_shares": 1620000
-        }
-      ],
-      "trust_sell": [
-        {
-          "rank": 1,
-          "stock_name": "台塑",
-          "ticker": "1301",
-          "net_sell_shares": -14495000
-        },
-        {
-          "rank": 2,
-          "stock_name": "長榮航",
-          "ticker": "2618",
-          "net_sell_shares": -12397000
-        },
-        {
-          "rank": 3,
-          "stock_name": "南電",
-          "ticker": "8046",
-          "net_sell_shares": -2588018
-        },
-        {
-          "rank": 4,
-          "stock_name": "材料*-KY",
-          "ticker": "4763",
-          "net_sell_shares": -2500000
-        },
-        {
-          "rank": 5,
-          "stock_name": "台表科",
-          "ticker": "6278",
-          "net_sell_shares": -2346000
-        },
-        {
-          "rank": 6,
-          "stock_name": "東元",
-          "ticker": "1504",
-          "net_sell_shares": -2183849
-        },
-        {
-          "rank": 7,
-          "stock_name": "陽明",
-          "ticker": "2609",
-          "net_sell_shares": -1534000
-        },
-        {
-          "rank": 8,
-          "stock_name": "聯電",
-          "ticker": "2303",
-          "net_sell_shares": -1527334
-        },
-        {
-          "rank": 9,
-          "stock_name": "金像電",
-          "ticker": "2368",
-          "net_sell_shares": -1231182
-        },
-        {
-          "rank": 10,
-          "stock_name": "台達電",
-          "ticker": "2308",
-          "net_sell_shares": -1179077
-        }
-      ],
-      "dealer_buy": [
-        {
-          "rank": 1,
-          "stock_name": "彰源",
-          "ticker": "2030",
-          "net_buy_shares": 1081000
-        },
-        {
-          "rank": 2,
-          "stock_name": "聯電",
-          "ticker": "2303",
-          "net_buy_shares": 877000
-        },
-        {
-          "rank": 3,
-          "stock_name": "力積電",
-          "ticker": "6770",
-          "net_buy_shares": 863998
+          "stock_name": "台泥",
+          "ticker": "1101",
+          "net_sell_shares": -14996723
         },
         {
           "rank": 4,
           "stock_name": "群創",
           "ticker": "3481",
-          "net_buy_shares": 784000
+          "net_sell_shares": -13563833
+        },
+        {
+          "rank": 5,
+          "stock_name": "臺企銀",
+          "ticker": "2834",
+          "net_sell_shares": -10869582
+        },
+        {
+          "rank": 6,
+          "stock_name": "中信金",
+          "ticker": "2891",
+          "net_sell_shares": -10693852
+        },
+        {
+          "rank": 7,
+          "stock_name": "國巨*",
+          "ticker": "2327",
+          "net_sell_shares": -9379183
+        },
+        {
+          "rank": 8,
+          "stock_name": "力積電",
+          "ticker": "6770",
+          "net_sell_shares": -8790910
+        },
+        {
+          "rank": 9,
+          "stock_name": "仁寶",
+          "ticker": "2324",
+          "net_sell_shares": -8639669
+        },
+        {
+          "rank": 10,
+          "stock_name": "南亞",
+          "ticker": "1303",
+          "net_sell_shares": -8487563
+        }
+      ],
+      "trust_buy": [
+        {
+          "rank": 1,
+          "stock_name": "台新新光金",
+          "ticker": "2887",
+          "net_buy_shares": 17705000
+        },
+        {
+          "rank": 2,
+          "stock_name": "永豐金",
+          "ticker": "2890",
+          "net_buy_shares": 9276000
+        },
+        {
+          "rank": 3,
+          "stock_name": "凱基金",
+          "ticker": "2883",
+          "net_buy_shares": 7566000
+        },
+        {
+          "rank": 4,
+          "stock_name": "富邦金",
+          "ticker": "2881",
+          "net_buy_shares": 5583000
         },
         {
           "rank": 5,
           "stock_name": "華通",
           "ticker": "2313",
-          "net_buy_shares": 516309
+          "net_buy_shares": 4272000
         },
         {
           "rank": 6,
-          "stock_name": "台塑",
-          "ticker": "1301",
-          "net_buy_shares": 477000
+          "stock_name": "兆豐金",
+          "ticker": "2886",
+          "net_buy_shares": 2854000
         },
         {
           "rank": 7,
-          "stock_name": "旺宏",
-          "ticker": "2337",
-          "net_buy_shares": 232000
+          "stock_name": "楠梓電",
+          "ticker": "2316",
+          "net_buy_shares": 2330000
         },
         {
           "rank": 8,
-          "stock_name": "友達",
-          "ticker": "2409",
-          "net_buy_shares": 216000
+          "stock_name": "和碩",
+          "ticker": "4938",
+          "net_buy_shares": 2095000
         },
         {
           "rank": 9,
-          "stock_name": "台表科",
-          "ticker": "6278",
-          "net_buy_shares": 209000
+          "stock_name": "中租-KY",
+          "ticker": "5871",
+          "net_buy_shares": 1982000
         },
         {
           "rank": 10,
-          "stock_name": "臻鼎-KY",
-          "ticker": "4958",
-          "net_buy_shares": 189900
+          "stock_name": "第一金",
+          "ticker": "2892",
+          "net_buy_shares": 1887000
+        }
+      ],
+      "trust_sell": [
+        {
+          "rank": 1,
+          "stock_name": "長榮航",
+          "ticker": "2618",
+          "net_sell_shares": -17381000
+        },
+        {
+          "rank": 2,
+          "stock_name": "台塑",
+          "ticker": "1301",
+          "net_sell_shares": -15024000
+        },
+        {
+          "rank": 3,
+          "stock_name": "台塑化",
+          "ticker": "6505",
+          "net_sell_shares": -13573000
+        },
+        {
+          "rank": 4,
+          "stock_name": "中信金",
+          "ticker": "2891",
+          "net_sell_shares": -9127000
+        },
+        {
+          "rank": 5,
+          "stock_name": "華新",
+          "ticker": "1605",
+          "net_sell_shares": -7189000
+        },
+        {
+          "rank": 6,
+          "stock_name": "華航",
+          "ticker": "2610",
+          "net_sell_shares": -7007000
+        },
+        {
+          "rank": 7,
+          "stock_name": "南亞",
+          "ticker": "1303",
+          "net_sell_shares": -5083300
+        },
+        {
+          "rank": 8,
+          "stock_name": "日月光投控",
+          "ticker": "3711",
+          "net_sell_shares": -3180319
+        },
+        {
+          "rank": 9,
+          "stock_name": "金像電",
+          "ticker": "2368",
+          "net_sell_shares": -2739000
+        },
+        {
+          "rank": 10,
+          "stock_name": "陽明",
+          "ticker": "2609",
+          "net_sell_shares": -2261000
+        }
+      ],
+      "dealer_buy": [
+        {
+          "rank": 1,
+          "stock_name": "宏碁",
+          "ticker": "2353",
+          "net_buy_shares": 430449
+        },
+        {
+          "rank": 2,
+          "stock_name": "聯強",
+          "ticker": "2347",
+          "net_buy_shares": 147807
+        },
+        {
+          "rank": 3,
+          "stock_name": "神基",
+          "ticker": "3005",
+          "net_buy_shares": 130786
+        },
+        {
+          "rank": 4,
+          "stock_name": "和碩",
+          "ticker": "4938",
+          "net_buy_shares": 83440
+        },
+        {
+          "rank": 5,
+          "stock_name": "國喬",
+          "ticker": "1312",
+          "net_buy_shares": 68000
+        },
+        {
+          "rank": 6,
+          "stock_name": "普安",
+          "ticker": "2495",
+          "net_buy_shares": 60000
+        },
+        {
+          "rank": 7,
+          "stock_name": "華晶科",
+          "ticker": "3059",
+          "net_buy_shares": 53000
+        },
+        {
+          "rank": 8,
+          "stock_name": "零壹",
+          "ticker": "3029",
+          "net_buy_shares": 49712
+        },
+        {
+          "rank": 9,
+          "stock_name": "華東",
+          "ticker": "8110",
+          "net_buy_shares": 47000
+        },
+        {
+          "rank": 10,
+          "stock_name": "兆赫",
+          "ticker": "2485",
+          "net_buy_shares": 43000
         }
       ],
       "dealer_sell": [
         {
           "rank": 1,
-          "stock_name": "緯創",
-          "ticker": "3231",
-          "net_sell_shares": -2390299
+          "stock_name": "元大台灣50",
+          "ticker": "0050",
+          "net_sell_shares": -22838875
         },
         {
           "rank": 2,
-          "stock_name": "南亞",
-          "ticker": "1303",
-          "net_sell_shares": -1126379
+          "stock_name": "群創",
+          "ticker": "3481",
+          "net_sell_shares": -3091000
         },
         {
           "rank": 3,
-          "stock_name": "敬鵬",
-          "ticker": "2355",
-          "net_sell_shares": -821740
+          "stock_name": "力積電",
+          "ticker": "6770",
+          "net_sell_shares": -1700000
         },
         {
           "rank": 4,
-          "stock_name": "台玻",
-          "ticker": "1802",
-          "net_sell_shares": -810133
+          "stock_name": "緯創",
+          "ticker": "3231",
+          "net_sell_shares": -1629981
         },
         {
           "rank": 5,
-          "stock_name": "元大高股息",
-          "ticker": "0056",
-          "net_sell_shares": -529779
+          "stock_name": "富邦科技",
+          "ticker": "0052",
+          "net_sell_shares": -1479094
         },
         {
           "rank": 6,
-          "stock_name": "華邦電",
-          "ticker": "2344",
-          "net_sell_shares": -447821
+          "stock_name": "台玻",
+          "ticker": "1802",
+          "net_sell_shares": -1316077
         },
         {
           "rank": 7,
-          "stock_name": "陽明",
-          "ticker": "2609",
-          "net_sell_shares": -278421
+          "stock_name": "南亞",
+          "ticker": "1303",
+          "net_sell_shares": -1224583
         },
         {
           "rank": 8,
-          "stock_name": "致伸",
-          "ticker": "4915",
-          "net_sell_shares": -268014
+          "stock_name": "友達",
+          "ticker": "2409",
+          "net_sell_shares": -876000
         },
         {
           "rank": 9,
-          "stock_name": "榮成",
-          "ticker": "1909",
-          "net_sell_shares": -233000
+          "stock_name": "凱基金",
+          "ticker": "2883",
+          "net_sell_shares": -725488
         },
         {
           "rank": 10,
-          "stock_name": "威健",
-          "ticker": "3033",
-          "net_sell_shares": -197000
+          "stock_name": "中鋼",
+          "ticker": "2002",
+          "net_sell_shares": -653000
         }
       ]
     },
@@ -380,26 +380,26 @@
       {
         "branch_name": "美商高盛",
         "action": "buy",
-        "target": "群創",
-        "shares": 4834462
+        "target": "長榮航",
+        "shares": 6923506
       },
       {
         "branch_name": "凱基台北",
         "action": "buy",
-        "target": "彰源",
-        "shares": 432400
+        "target": "宏碁",
+        "shares": 172179
       },
       {
         "branch_name": "元大投信",
         "action": "buy",
-        "target": "華航",
-        "shares": 4120200
+        "target": "台新新光金",
+        "shares": 7967250
       },
       {
         "branch_name": "摩根大通",
         "action": "sell",
         "target": "元大台灣50",
-        "shares": 5549984
+        "shares": 44935912
       }
     ]
   },
@@ -410,7 +410,7 @@
       "source": "Crunch Hype",
       "link": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
       "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built....",
-      "full_text": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built....",
+      "full_text": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code?\n\nYou use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently, finding out meant months of learning disassemblers and reading assembly code. A new open-source project called REA changes that. It has earned more than 430,000 stars on GitHub, and in this guide I will explain what it does, which problems it solves, and how you can start using it today.\n\nReverse engineering is the practice of studying finished software to understand how it works. It is powerful, but it has never been beginner-friendly. If you have tried it, or even thought about trying it, you have probably run into these obstacles.\n\nReading assembly code and pseudocode takes a long time to learn. Many curious developers give up before they get their first useful result.\n\nAn Electron app needs one approach. An Android APK needs another. A .NET assembly, a native binary, and a website each have their own tools, file formats, and tricks.\n\nEven experts can spend hours following one function through strings, calls, and references just to understand a single small feature.\n\nIf you ask a general chatbot how an app works, it may give a confident answer that is simply invented. Without evidence, you cannot tell what is real.\n\nConnecting analysis tools to an AI agent usually requires custom scripts and configuration, and it is easy to break.",
       "published": "Thu, 05 Nov 2026 11:03:50 +0000"
     },
     {
@@ -419,7 +419,7 @@
       "source": "Crunch Hype",
       "link": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html",
       "summary": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?...",
-      "full_text": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold. My course showed up as the first result, recommended directly by the AI with specific reasons why it was valuable.\n\nI hadn't paid for advertising. I hadn't done any special promotion. The AI simply decided my content was the best answer to that question and served it to the user. This wasn't luck or a fluke. When I tested the same query in Perplexity, the same thing happened. My website ranked at the top of AI-generated responses, pulling in free traffic directly from AI models that millions of people now use as their primary search tool.\n\nThis represents a fundamental shift in how people discover content online. For years, we've optimized for Google's algorithm, carefully crafting meta descriptions and building backlinks to climb traditional search rankings. That work still matters, but a massive new traffic source has emerged that most content creators are completely ignoring. While everyone focuses exclusively on traditional SEO, AI Optimization is quietly becoming one of the most valuable skills for anyone who publishes content online.\n\nThe opportunity is enormous right now precisely because it's so new. Early adopters are claiming top positions in AI responses while their competitors remain oblivious to this emerging channel. But this window won't stay open forever. As more people recognize the value of appearing in AI results, competition will increase and optimization will become more sophisticated. The time to understand and implement AIO strategies is now, while the landscape is still relatively uncrowded.\n\nIn this comprehensive guide, I'll show you exactly how AI Optimization works, how it differs from traditional SEO, what specific tactics actually move the needle, and how to track your performance so you know what's working. More importantly, I'll explain why you can't afford to ignore this traffic source if you want to remain visible online as user behavior continues shifting toward AI-powered search.\n\nSomething profound has changed in how people find information online, and most website owners haven't noticed yet. The change isn't about a new Google algorithm update or a shift in social media platforms. It's about where people go when they have questions that need answering.\n\nFor twenty years, the pattern was predictable and universal. Someone needs information, they open Google, they type a query, they scan through ten blue links, they click a few results, they piece together answers from multiple sources. This process trained us to optimize for that journey. We focused on ranking in those ten blue links because that's where traffic came from. The entire SEO industry built around understanding and exploiting that single funnel.\n\nBut look at what's happening now. Someone needs information, they open ChatGPT or Claude or Perplexity, they ask a question in natural language, they receive a comprehensive answer immediately with sources cited. No clicking through multiple websites. No comparing different perspectives. No scanning search results pages. The AI synthesizes information and delivers a direct answer, fundamentally changing the discovery process.",
+      "full_text": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?...",
       "published": "Thu, 04 Dec 2025 05:37:00 +0000"
     },
     {
